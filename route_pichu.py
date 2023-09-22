@@ -29,7 +29,7 @@ def moves(map, row, col):
     moves = ((row + 1, col), (row - 1, col), (row, col - 1), (row, col + 1))
 
     # Return only moves that are within the house_map and legal (i.e. go through open space ".")
-    return [(idx,move) for idx, move in enumerate(moves) if valid_index(move, len(map), len(map[0])) and (map[move[0]][move[1]] in ".@") and house_map[move[0]][move[1]] != "X"]
+    return [(idx,move) for idx, move in enumerate(moves) if valid_index(move, len(map), len(map[0])) and (map[move[0]][move[1]] in ".@") ]
 # Heuristic function
 def heuristic(pos):
     goal = (5,6)

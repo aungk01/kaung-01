@@ -12,8 +12,7 @@
 
 Modifications.
     A few modifications are added to the program:
-     - Added  house_map[move[0]][move[1]] != "X" in moves functions since it was not               provided in oroginal code which casued program not to achieve correct route in              searching the goal state @.
-     - Manhattend distance is used in heuristic function to set the priority for priority          queue with the goal stat location goal(5,6) is provided in the function. Priotize to        Explore from the state closest to the goal state.
+     - Manhatten distance is used in heuristic function to set the priority for priority           queue with the goal stat location goal(5,6) is provided in the function. Priotize to        Explore from the state closest to the goal state.
    
 Alogrithm:
 A* search

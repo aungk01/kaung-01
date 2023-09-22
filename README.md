@@ -2,7 +2,10 @@
 
  Part 1: Navigation
 
-    At the beginning, the program is often failing due to the fact that it was revisiting visited states again and again. This is becasue, the program did not have mechanism to remember visited and will revisit visited again. This problem is solved by introducing set fuction called visited = set().
+    At the beginning, the program is often failing due to the fact that it was 
+revisiting visited states again and again. This is becasue, the program did 
+not have mechanism to remember visited and will revisit visited again.
+This problem is solved by introducing set fuction called visited = set().
 
  Steps in creating the program:
    I started with DFS as the by using stack
